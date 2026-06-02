@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verde_primario">#1B4D3E</color>
+    <color name="verde_escuro">#085041</color>
+    <color name="verde_claro">#9FD8C0</color>
+    <color name="verde_badge">#E1F5EE</color>
+    <color name="laranja_alerta">#E85D24</color>
+    <color name="amarelo_obs">#EF9F27</color>
+    <color name="vermelho_exclusao">#C0392B</color>
+    <color name="background_light">#F4F3F0</color>
+    <color name="surface_color">#EBEBEA</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#888888</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

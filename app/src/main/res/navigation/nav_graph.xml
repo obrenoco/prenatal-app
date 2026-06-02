@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/listaFragment">
+
+    <fragment
+        android:id="@+id/listaFragment"
+        android:name="com.prenatal.app.ui.lista.ListaFragment"
+        android:label="Pacientes">
+        <action
+            android:id="@+id/action_lista_to_cadastro"
+            app:destination="@id/cadastroFragment" />
+        <action
+            android:id="@+id/action_lista_to_detalhe"
+            app:destination="@id/detalheFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cadastroFragment"
+        android:name="com.prenatal.app.ui.cadastro.CadastroFragment"
+        android:label="Nova paciente" />
+
+    <fragment
+        android:id="@+id/detalheFragment"
+        android:name="com.prenatal.app.ui.detalhe.DetalheFragment"
+        android:label="Paciente">
+        <action
+            android:id="@+id/action_detalhe_to_consulta"
+            app:destination="@id/registroConsultaFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registroConsultaFragment"
+        android:name="com.prenatal.app.ui.consulta.RegistroConsultaFragment"
+        android:label="Registrar consulta" />
+
+</navigation>

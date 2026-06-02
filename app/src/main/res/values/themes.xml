@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PrenatalApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/verde_primario</item>
+        <item name="colorPrimaryVariant">@color/verde_escuro</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/verde_claro</item>
+        <item name="colorOnSecondary">@color/verde_escuro</item>
+        <item name="android:statusBarColor">@color/verde_primario</item>
+        <item name="android:windowBackground">@color/background_light</item>
+    </style>
+</resources>
